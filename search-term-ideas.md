@@ -11,6 +11,7 @@
 * intubated
 * breathing tube
 * "put under"
+* 
 
 # identifying complications
 
@@ -21,3 +22,10 @@
 * emergency
 * "woke up"
 * "awake during"
+
+
+
+#identifying relevant cohort 
+
+* child
+* parent 
