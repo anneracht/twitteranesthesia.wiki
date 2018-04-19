@@ -11,3 +11,8 @@ Convert to Lower case then regex match
 
 Python
 
+```
+for y in range(2003, 2015):
+    for m in range(0, 3):
+       print "messages_%i_%i" %(y, m)
+```
