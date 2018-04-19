@@ -1,0 +1,21 @@
+# identify surgery/anesthesia event
+anesthesia (anesthetic etc etc)
+appendectomy
+tonsillectomy
+"ear tubes"
+myringotomy
+surgery
+"cancer surgery"
+MRI
+intubated
+breathing tube
+"put under"
+
+# identifying complications
+nausea
+vomiting
+pain (agony)
+death, died
+emergency
+"woke up"
+"awake during"
