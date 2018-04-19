@@ -9,6 +9,8 @@ Convert to Lower case then regex match
 
 `Select message from msgs_2016_04,msgs_2016_05,msgs_2016_06 where message regexp ".*an?sthesia.*";`
 
+ select region,country,tweet_location from msgs_2018_03 order by retweeted  
+
 Python
 
 ```
