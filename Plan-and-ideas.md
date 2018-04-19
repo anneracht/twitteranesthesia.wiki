@@ -40,3 +40,33 @@ Outcomes:
 
 References:
  - Scott Cook-Sather, Anesthesiology, tweets/texts during surgery!
+## Assess official or semi-official literature designed for peri-op preparation for patients/families.
+
+##
+
+Brenda and Sal conference call 4/5/2018
+
+q1 - twitter vs blogs: twitter API may be suboptimal, but easier to get started
+q2 - if we do training, we do get access to 1%. The garden hose data set is on a Hadoop cluster (giant).
+
+recs from Brenda: focus on keywords. "garden hose" is 10% of twitter, of tiny hose of 1%.
+***1 way***:
+- try to identify parents, e.g. My DD (darling daughter)!
+- within that subset - look for references to surgical things, e.g. 'surgery' or 'tonsils'
+- analyze based on that subset. maybe ~100 people!? look manually at pre- and intra- and post-op.
+- once have these people, we can pull all their public tweets
+ - see http://wiki.wwbp.org/ and get started with just SQL queirs. pwd = wwbp222
+
+2 way:
+- look for key words in bulk set
+
+3 - PROSPECTIVE - can get more focussed and complete data, e.g. stream maybe relevant tweets for a few months or more.
+
+4 - twitter groups, e.g. "parents who have had tonsillectomy" "snowball recruiting"
+
+***5*** - qualitative review - would be okay to review moderate number (scrape or manual?) on parent/patient blogs. **good for finding keywords***
+
+## bioninformatics meeting comments 4/17/2018
+
+ - Aaron has expert twitter contact at UPenn - will send email address
+ - special hashtags relating to specific diseases, e.g. #musculardistrophy, or less obvious. Forming a lexicon of these in anesthesia is a potential secondary research goal.
