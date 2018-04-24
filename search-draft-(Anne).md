@@ -38,6 +38,6 @@ select message from msgs_2018_03 where message regexp "anesthesia" and message r
 
 
 Wildcards
-1st filter : command AND  
+1st filter : where >   
 2nd filter: 
 3rd filter:
