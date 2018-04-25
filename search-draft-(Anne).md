@@ -35,9 +35,20 @@ select message from msgs_2018_03 where message regexp "anesthesia" and message r
 
 
 *memo to self, commands are capital letter sensitive*
+*select, from, where*
 
 
-Wildcards
-1st filter : where >   
-2nd filter: 
-3rd filter:
+25 April 
+select message from msgs_2018_03 where message regexp ('anesth+' OR 'surg+' OR 'under*' OR  'sleep' or 'doc+' OR 'sick*' OR 'puke*' OR 'pain?') and message regexp ('tomy+' OR 'ectomy+' OR 'opera+' OR 'ia+' OR 'air+') and message regex ('kid' OR 'child' OR 'school' OR 'baby' Or 'my*' OR 'little*' OR 'young*');
+
+
+a) 
+
+
+
+RegExp 
+
+( 1 ) AND ( 2 ) AND ( 3 ) 
+1: procedure 
+2: condition 
+3: population
