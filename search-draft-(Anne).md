@@ -131,8 +131,79 @@ select message from msgs_2018_02 where message regexp  ('\.*ectomy.*' or '\surge
 
 
 12.15 pm
-select count(*) from msgs_2018_03 where message regexp ('\.*anesth.*' OR '.*surg.*' OR 'under' OR  'sleep' or '\.*doc.*' or '\.*drug.*' or 'hernia') and message regexp ('\.*tomy.*' OR 'operat.*' OR 'repair' OR 'hernia') and message regexp ('kid' OR 'child' OR 'baby' OR 'my baby' OR 'little' OR 'young');
+select count(*) from msgs_2018_03 where message regexp ('\.*anesth.*' or '.*surg.*' or '\.*doc.*' or '\.*drug.*') and message regexp ('\.*tomy.*' or 'operat.*' or 'repair' or 'hernia') and message regexp ('kid' or 'child' or 'baby' or 'little' or 'young');
 
+
+1220 pm 
+select count(*) from msgs_2018_03 where message regexp ('\.*anesth.*' or '.*surg.*' or '\.*doc.*' or '\.*drug.*') and message regexp ('\.*tomy.*' or 'operat.*' or 'repair' or 'hernia') and message regexp ('kid' or 'child' or 'baby' or 'little' or 'young');
++----------+
+| count(*) |
++----------+
+| 18901849 |
++----------+
+
+1500 
+select count(*) from msgs_2018_03 where message regexp ('.*anesth.*' or '.*surg.*' or '.*doc.*' or '.*drug.*') and message regexp ('.*tomy.*' or 'operat.*' or 'repair' or 'hernia') and message regexp ('kid' or 'child' or 'baby' or 'little' or 'young');
+
+select count(*) from msgs_2018_03 where message regexp ('.*anesth.*' or '.*surg.*' or '.*doc.*' or '.*drug.*') and message regexp ('.*tomy.*' or 'operat.*' or 'repair' or 'hernia') and message regexp ('kid' or 'child' or 'baby' or 'little' or 'young');
++----------+
+| count(*) |
++----------+
+| 18901849 |
++----------+
+
+select count(*) from msgs_2018_03 where message regexp ('.*anesth.*' or '.*surg.*' or '.*doc.*' or '.*drug.*') and message regexp ('.*tomy.*' or 'operat.*' or 'repair' or 'hernia') and message regexp ('kid' or 'child' or 'baby' or 'little' or 'young') and message regexp ('.*hurt.*' or 'pain' or 'vomit.*' or 'puke');
+
++----------+
+| count(*) |
++----------+
+| 18901849 |
++----------+
+
+select count(*) from msgs_2018_02 where message regexp  ('\.*ectomy.*' or 'surgery' or '.*operat.*' or 'repair' or 'hernia' or '.*otomy*.') and message regexp ('kid' or 'child' or 'baby') and message regexp ('.*anesth.*' or 'put under');
+
++----------+
+| count(*) |
++----------+
+| 18528451 |
++----------+
+
+1600
+select count(*) from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*' or '.*otomy*.') and message regexp ('.*anesth.*' or 'put under') and message regexp ('.*hurt.*' or 'pain' or 'vomit.*' or 'puke');
++----------+
+| count(*) |
++----------+
+| 18528451 |
++----------+
+
+select count(*) from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*' or '.*tomy*.') and  message regexp ('hurt.*' or 'pain' or 'vomit.*' or 'puke') and message regexp ('anes.*');
++----------+
+| count(*) |
++----------+
+|    23762 |
++----------+
+
+select count(*) from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*' or '.*tomy*.') and  message regexp ('hurt.*' or 'pain' or 'vomit.*' or 'puke') and message regexp ('anes.*') and message regexp ('sick');
++----------+
+| count(*) |
++----------+
+|        4 |
++----------+
+
+1615
+select message from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*' or '.*tomy*.') and  message regexp ('hurt.*' or 'pain' or 'vomit.*' or 'puke') and message regexp ('anes.*') and message regexp ('sick');
+
++------------------------------------------------------------------------------------------------------------------------------------------------+
+| message                                                                                                                                        |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+| RT @_xovanessaa: if he isn’t really making another disc w Aventura, ima be sick AF https://t.co/jqZPi0dgqm                                     |
+| @chrislhayes Any person in Janesville,WI, who still votes for this sick bastard, should be banished from their fami… https://t.co/oEv8bu0Akz   |
+| RT @KanesPicks: @AmirN93 @Brian477321 pretty sick of hearing about the premium - if I buy at $5 and it goes to $10 - who gives af about the…   |
+| RT @NmktHurricanes: Jeez @mgoeree10 with an absolutely sick goal in the 3rd! Fraser Kirk picks up a shutout & we win 4-0.
+
+With the W we ha…   |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+4 rows in set, 7 warnings (1 min 55.91 sec)
 
 
 Important highlights 
