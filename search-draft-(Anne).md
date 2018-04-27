@@ -169,7 +169,7 @@ select count(*) from msgs_2018_02 where message regexp  ('\.*ectomy.*' or 'surge
 +----------+
 
 1600
-select count(*) from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*' or '.*otomy*.') and message regexp ('.*anesth.*' or 'put under') and message regexp ('.*hurt.*' or 'pain' or 'vomit.*' or 'puke');
+select count(*) from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*' or '.*otomy*.') and message regexp ('.*anesth.*' or 'put under') and message regexp ('.*hurt.*' or 'pain' or 'vomit.*' or 'puke') limit 100;
 +----------+
 | count(*) |
 +----------+
@@ -204,6 +204,68 @@ select message from msgs_2018_02 where message regexp  ('surgery' or '.*operat.*
 With the W we ha…   |
 +------------------------------------------------------------------------------------------------------------------------------------------------+
 4 rows in set, 7 warnings (1 min 55.91 sec)
+
+
+
+27 April 
+select message from msgs_2018_02 where message regexp 'anesthesia' limit 100; > 1
+select message from msgs_2018_03 where message regexp 'anesthesia' and message regexp 'pain' limit 100; = > 1
+select count(*) from msgs_2018_03 where message regexp 'anesthesia' and message regexp 'pain' limit 100;
++----------+
+| count(*) |
++----------+
+|        5 |
++----------+
++-----------------------------------------------------------------------------------------------------------------------------------------------+
+| message                                                                                                                                       |
++-----------------------------------------------------------------------------------------------------------------------------------------------+
+| The anesthesia is wearing off my neck. Starting to get more pain. Time to say #goodnight! #boise… https://t.co/UQfexpApo3                     |
+| BEST QUOTE I'VE HEARD IN A WHILE:
+Ego is the anesthesia that deadens the pain of stupidity - Dr. Rick Rigsby                                  |
+| Take note:
+"Ego is the anesthesia the deadens the pain of stupidity. Pride is the burden of a foolish person." -Dr. Rick Rigsby               |
+| Ego is the anesthesia that dead end the pain of stupidity.                                                                                    |
+| Our patient care mission is to provide safe, effective, comprehensive general anesthesia and acute pain management… https://t.co/qLfN06rRLZ   |
++-----------------------------------------------------------------------------------------------------------------------------------------------+
+
+select message from msgs_2018_02 where message regexp 'anesthesia' and message regexp 'pain';
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------+
+| message                                                                                                                                        |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+| RT @PJ_Palits: Being a means to control & manage pain & providing a way to break through emotional numbness. We have self-anesthesia that a…   |
+| RT @Dental_Boards: Dentistry iQ: "How dental hygienists can make anesthesia less of a pain." Read more... https://t.co/CDrqqRXK8u              |
+| RT @daspainbrain: Effects of propofol anesthesia on the processing of noxious stimuli in the spinal cord and the brain https://t.co/BiuFG6K…   |
+| When u get Staples in yo head w/ no anesthesia you can't be real & felt no pain ?                                                              |
+| Effects of pregabalin on postoperative pain after hysterectomy under spinal anesthesia with intrathecal morphine: A… https://t.co/Pjb5XCoZQT   |
+| Ego is the anesthesia that deadens the pain of stupidity.                                                                                      |
+| RT @phpress: If you visit America, a slip, a fall, a broken arm, a visit to the ER, painkillers, anesthesia, setting the bone, the cast and…   |
+| "Ego is the anesthesia that deadens the pain of stupidity."                                                                                    |
+| RT @danrivermama: Ego is the anesthesia that deadens the pain of stupidity.
+#ImpeachTrump #TrumpRussia #TrumpResign #Collusion #resist #GOP…   |
+| Oooh boy... the anesthesia is wearing off... I’m starting feel some pain now...                                                                |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+10 rows in set (1 min 9.55 sec)
+
+select message from msgs_2018_01 where message regexp 'anesthesia' and message regexp 'pain';
+
+select message from msgs_2018_01 where message regexp 'myringotomy';
+Empty set (1 min 9.31 sec)
+
+
+
+
+Count (surgery and pain) 
+select count(*) from msgs_2017_10 where message regexp 'surgery' and message regexp 'pain';
+March 2018- 107
+February 2018 - 216
+Jan 2018 - 142
+2017
+Jan Feb March April May June July Aug Sept Oct Nov - 121 Dec - 125
+2016
+
+
 
 
 Important highlights 
