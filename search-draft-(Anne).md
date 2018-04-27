@@ -254,6 +254,15 @@ select message from msgs_2018_01 where message regexp 'myringotomy';
 Empty set (1 min 9.31 sec)
 
 
+mysql> select message from msgs_2018_03 where message regexp 'my kid' and message regexp 'surgery';
++------------------------------------------------------------------------------------------------------------------------------------------------+
+| message                                                                                                                                        |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+| "They had to take her into emergency surgery and get a vein from her leg and build a new artery to keep my kidney i… https://t.co/6qVMIeGJgp   |
+| RT @pushforward40: Thank you Twitter family for all your prayers for my kidney donation to my dad. The surgery went well yesterday and now…    |
+| my kid had a surgery at middlemore about 8 years ago... I am optimistic that the place hadn't gone completely to hell by then                  |
++------------------------------------------------------------------------------------------------------------------------------------------------+
+3 rows in set (1 min 10.14 sec)
 
 
 Count (surgery and pain) 
