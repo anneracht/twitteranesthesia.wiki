@@ -275,6 +275,12 @@ Jan Feb March April May June July Aug Sept Oct Nov - 121 Dec - 125
 2016
 
 
+8th May 
+
+select message from msgs_2018_03 where message regexp "(baby|anesthesia)";
+
+
+
 
 
 Important highlights 
